@@ -13,6 +13,12 @@
   <img src="https://img.shields.io/badge/Hong_Kong-334155?style=for-the-badge&amp;logo=googlemaps&amp;logoColor=white" alt="Hong Kong">
 </p>
 
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/nathan1658?theme=1">
+    <img width="100%" src="https://git-wrapped.com/api/github/wrapped-card?username=nathan1658&amp;theme=1" alt="My 2026 GitHub Wrapped">
+  </a>
+</p>
+
 ## About Me
 
 I am a full-stack developer and technology enthusiast who enjoys turning an idea into a complete working product. I move across product thinking, UX, frontend, backend, data, automation, deployment, and iteration—whatever the problem needs.
