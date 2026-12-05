@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="https://git-wrapped.com/profiles/nathan1658?theme=1">
-    <img width="100%" src="https://git-wrapped.com/api/github/wrapped-card?username=nathan1658&amp;theme=1" alt="My 2026 GitHub Wrapped">
+    <img width="100%" src="./profile/wrapped-2026.png" alt="My 2026 GitHub Wrapped">
   </a>
 </p>
 
